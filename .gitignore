@@ -399,5 +399,17 @@ FodyWeavers.xsd
 # JetBrains Rider
 *.sln.iml
 
-# App packages
-*.AppPackages/
+# Single Target Config
+solution-config.props
+# Publish Profiles
+!**/Properties/PublishProfiles/*.pubxml
+
+# VS Code files for those working on multiple tools
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+*.code-workspace
+/src/.vscode
+/src/.vsconfig
